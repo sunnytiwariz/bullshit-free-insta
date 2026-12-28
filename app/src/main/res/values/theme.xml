@@ -1,0 +1,17 @@
+<resources>
+    <color name="pine">#1A654C</color>
+    <color name="paper">#FFFFFF</color>
+    <color name="ink">#162823</color>
+    <color name="muted">#59665F</color>
+    <color name="active">#D0F6E4</color>
+    <color name="line">#E4EAE7</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/pine</item>
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:statusBarColor">@color/paper</item>
+        <item name="android:navigationBarColor">@color/paper</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

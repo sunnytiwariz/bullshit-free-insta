@@ -1,0 +1,17 @@
+.gradle/
+.idea/
+build/
+local.properties
+*.jks
+*.keystore
+*.p12
+*.key
+*.pem
+*.apk
+*.idsig
+*.iml
+node_modules/
+.DS_Store
+
+# Track only the checked, signed download.
+!/downloads/Bullshit-Free-Insta.apk
