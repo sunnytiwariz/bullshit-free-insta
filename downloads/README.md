@@ -1,12 +1,7 @@
-# Android download
+# Android installer
 
 **[Download Bullshit-Free-Insta.apk](https://github.com/sunnytiwariz/bullshit-free-insta/raw/refs/heads/main/downloads/Bullshit-Free-Insta.apk)**
 
-This is the only file you need. It works as the installer for both phones and tablets running Android 8.0 or newer.
+Version 2.0.0 beta. One signed companion APK for Android phones and tablets. Requires the official Instagram Lite app. The optional [checksum](SHA256SUMS) verifies the file.
 
-| File | Purpose |
-| --- | --- |
-| [Bullshit-Free-Insta.apk](Bullshit-Free-Insta.apk) | Signed Android installer, beta 1.0.0 |
-| [SHA256SUMS](SHA256SUMS) | Optional check that the file downloaded correctly |
-
-[Installation steps](../README.md#how-to-install) · [Help](../docs/HELP.md)
+[How to install](../README.md#set-up-once) · [Privacy and help](../docs/HELP.md)

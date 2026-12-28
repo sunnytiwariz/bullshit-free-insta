@@ -17,11 +17,11 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.10.2'
-      - name: Run routing and layout checks
+      - name: Test Lite tab detection
         run: |
           mkdir -p build/test-classes
-          javac -d build/test-classes app/src/main/java/dev/still/instafocus/Routes.java tests/RouteChecks.java
-          java -cp build/test-classes dev.still.instafocus.RouteChecks
+          javac -d build/test-classes app/src/main/java/dev/still/instafocus/Tabs.java tests/TabChecks.java
+          java -cp build/test-classes dev.still.instafocus.TabChecks
       - name: Assemble debug build
         run: gradle --no-daemon :app:assembleDebug
       - uses: actions/upload-artifact@v4

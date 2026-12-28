@@ -1,0 +1,4 @@
+<resources>
+    <string name="guard_name">Bullshit Free Insta · Hide tabs</string>
+    <string name="guard_description">Covers the Reels and Explore shortcuts in Instagram Lite. Accessibility allows screen access. This service checks navigation labels and positions locally. It cannot connect to the internet and does not save screen data. Switch it off here to restore the buttons.</string>
+</resources>

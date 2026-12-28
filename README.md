@@ -1,31 +1,26 @@
 # Bullshit Free Insta
 
-Keep up with friends and messages. Skip the Explore feed and endless Reels.
+**[Download the Android APK](https://github.com/sunnytiwariz/bullshit-free-insta/raw/refs/heads/main/downloads/Bullshit-Free-Insta.apk)** · [Get Instagram Lite](https://play.google.com/store/apps/details?id=com.instagram.lite)
 
-## [⬇ Download the Android app](https://github.com/sunnytiwariz/bullshit-free-insta/raw/refs/heads/main/downloads/Bullshit-Free-Insta.apk)
+**Version 2.0.0 beta** · Android 8+ · Requires official Instagram Lite
 
-**One APK for phones and tablets** · Android 8.0 or newer · Beta 1.0.0
+Hide the **Reels** and **Explore** shortcuts in Instagram Lite. Keep the normal Home feed, Add to Story, messages and profile. The old web client and extra navigation bar are gone.
 
-### How to install
+## Set up once
 
-1. Tap **Download the Android app** above on your phone or tablet.
-2. Open **Downloads**, tap **Bullshit-Free-Insta.apk** and choose **Install**.
-3. Tap **Open** and sign in on Instagram’s own page.
+1. Install **Instagram Lite** from Google Play and sign in there.
+2. Download and open **Bullshit-Free-Insta.apk**. If you have the signed v1 build, choose **Update**.
+3. Open **Bullshit Free Insta** and tap **Set up filter**. Read the Accessibility notice. If you agree, open Android’s Accessibility settings and enable **Bullshit Free Insta · Hide tabs** under installed apps or services.
+4. Open **Instagram Lite** as usual. You can use its normal icon from now on.
 
-You don’t need to download the code or unzip anything. If you see a page of file details, tap **Download raw file**.
+To undo, switch off the same service in Android Accessibility settings.
 
-### Where to tap
+## What to expect
 
-| I want to… | Tap |
-| --- | --- |
-| See posts from people I follow | **Home** |
-| Find a friend | **Search**, then type their username |
-| Read messages or watch a Reel someone sent | **Chats**. Use **Back** to return to the chat. |
-| See my posts, reposts and tags | **Profile** |
-| Sign out on this device | Hold **Home** and choose **Clear local session** |
+This independent companion covers the two recognized buttons and blocks taps on them. Their spaces stay blank. It has no login screen, browser or internet permission. Android Accessibility gives it screen access, so review the [privacy details](docs/HELP.md) before enabling it.
 
-The same buttons move to the side on wider screens. Instagram may ask you to sign in again.
+- When Explore and Search share a tab, that whole shortcut is hidden. Separate search controls remain usable.
+- Reels can still open from Home, DMs, links or swipes. This filter changes only the shortcuts.
+- Lite versions, languages and themes vary. Unknown layouts are left alone. This beta has passed offline checks but still needs testing with an installed copy of Lite.
 
-**Before you install** — This is an unofficial app that displays Instagram’s website. The signed APK passed signature checks and 171 offline tests passed. Live login and playback still need testing on a real device. Instagram updates can affect the filters.
-
-[Help and privacy](docs/HELP.md) · [APK and checksum](downloads/) · [Source code and build guide](docs/DEVELOPMENT.md)
+[Help and privacy](docs/HELP.md) · [Download and checksum](downloads/) · [Build and test](docs/DEVELOPMENT.md)

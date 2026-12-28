@@ -1,0 +1,9 @@
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/guard_description"
+    android:settingsActivity="dev.still.instafocus.MainActivity"
+    android:packageNames="com.instagram.lite"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged|typeViewScrolled"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:notificationTimeout="35"
+    android:accessibilityFlags="flagReportViewIds"
+    android:canRetrieveWindowContent="true"/>

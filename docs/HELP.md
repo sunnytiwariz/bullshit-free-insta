@@ -1,25 +1,25 @@
 # Help and privacy
 
-[Back to the download](../README.md)
+[Back to installation](../README.md)
 
-## What changes
+### Where are my messages and Stories?
 
-| Tab | What you see |
-| --- | --- |
-| **Home** | Requests the Following feed and hides recognized Reels, video posts and suggestions. If Instagram drops the Following URL, the app hides the ordinary feed and offers a retry. |
-| **Search** | Enter a username with or without `@` to open a profile directly. **Find by name** uses Instagram’s search when available, with discovery tiles filtered. You may need to enter the name again. |
-| **Chats** | Open a Reel someone sent you. The viewer restricts scrolling and next controls to keep playback on that clip. Press Back to return to the conversation. |
-| **Profile** | Keeps Instagram’s own profile layout, including Reposts, Tagged and the Reels grid. Profile thumbnails don’t unlock the standalone Reels viewer. If the app can’t find your profile link, it opens the account menu. |
+Open the official **Instagram Lite** app. Its own Home screen, Story composer and inbox are the ones you use. Bullshit Free Insta is just the setup screen for the optional filter. It does not import your old web session. If you want to remove old local data, clear the companion’s storage in Android app settings before setup.
 
-Navigation moves from the bottom to a side rail on wider screens. The app adapts to rotation, split screen and the keyboard. Instagram controls the width of posts inside the page.
+### Why do I still see the buttons?
 
-## Privacy and limitations
+Check that you opened Instagram **Lite** and turned on the service. The regular Instagram app is outside its scope. The filter looks for familiar navigation labels or IDs and position, including Home and neighboring controls. English and Hindi labels are supported on a best-effort basis. Missing or changed labels may leave one or both buttons visible. A screen rotation or a change of apps can briefly show or leave a cover while it rechecks the window. The cover uses the system light or dark theme, which can differ from Lite.
 
-- The only Android permission requested is `INTERNET`. Instagram handles login and receives web traffic. There is no custom password form, separate backend or app analytics.
-- WebView keeps cookies and site data on your device. **Hold Home → Clear local session** removes that local data. To revoke a session on Instagram, use Instagram’s account settings.
-- You can select an image or video to attach. Calls, camera capture, external links and background notifications are outside this build’s scope.
-- Instagram can change page layouts or restrict embedded login. Language and account differences can affect filtering, particularly suggestions and in-chat video. Some carousels containing video may be hidden.
+### Why am I missing Search?
 
-## Credits
+Some Lite layouts put Explore behind a tab labeled Search. When there is no separate Explore button, the filter covers that shortcut. If you need it or see a misplaced cover, disable **Bullshit Free Insta · Hide tabs** in Android Accessibility settings. Search fields in DMs are left alone.
 
-The temporary launcher icon adapts the [Instagram glyph from Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/instagram.svg) with a mint badge to distinguish this build. All marks belong to their respective owners.
+### What does Accessibility allow?
+
+Android grants powerful screen access. Enable it only if you trust this build. Accessibility events are scoped to the official Lite package. The service checks the active window’s package before inspecting navigation bounds, view IDs and accessibility descriptions. It puts up to two small, opaque, touch-blocking covers over matching buttons. It removes them when it detects that Lite is no longer active.
+
+The APK requests no internet, camera, microphone, contact or storage permission. The filter does not request typed text, take screenshots, save screen data, send analytics, simulate clicks or go Back. Instagram handles your account and media.
+
+If Android restricts the service, leave it off. The official app will still work without it. See [Android’s explanation of restricted settings](https://support.google.com/android/answer/12623953).
+
+This project is independent of Meta and Instagram.

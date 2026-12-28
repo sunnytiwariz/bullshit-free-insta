@@ -1,40 +1,39 @@
 # Developer guide
 
-[Back to the app and download](../README.md)
+[Installation and download](../README.md) · [Privacy](HELP.md)
 
-## Project files
+## Source
 
-| Location | Contents |
-| --- | --- |
-| [downloads/](../downloads/) | Signed APK and checksum |
-| [Android source](../app/src/main/java/dev/still/instafocus/) | Activity, navigation, profile lookup and URL rules |
-| [focus.js](../app/src/main/assets/focus.js) | Feed filters and single-clip playback controls |
-| [Resources](../app/src/main/res/) | Themes, navigation icons and launcher icon |
-| [tests/](../tests/) | Java routing tests and synthetic page tests |
-| [Build workflow](../.github/workflows/android.yml) | Manual GitHub Actions debug build |
+- [MainActivity](../app/src/main/java/dev/still/instafocus/MainActivity.java) shows setup status, links to Lite and opens Android settings on request.
+- [TabGuard](../app/src/main/java/dev/still/instafocus/TabGuard.java) scopes navigation checks to Lite. It maintains at most two touch-blocking accessibility windows.
+- [Tabs](../app/src/main/java/dev/still/instafocus/Tabs.java) matches control labels, IDs and bounds in screen pixels. It requires a Home anchor and other aligned navigation items, with no hardcoded tab positions.
+- [Service configuration](../app/src/main/res/xml/guard.xml) restricts event delivery to com.instagram.lite.
 
-## Build from source
+## Build
 
-Open the project in Android Studio with JDK 17, Android SDK 35 and a local Gradle 8.10.2 installation. From the repository root, run the following command.
+Use JDK 17, Android SDK 35 and Gradle 8.10.2. Run the commands below from the project root.
 
 ```sh
 gradle :app:assembleDebug
 ```
 
-Find the debug APK under `app/build/outputs/apk/debug/`. Alternatively, select **Actions → Build the Android test APK → Run workflow** and download the artifact from the completed run.
+The debug APK is in app/build/outputs/apk/debug/. The [manual workflow](../.github/workflows/android.yml) also builds a debug artifact. A debug build uses a different signing key and cannot replace the signed download in place. No signing keys are committed.
 
-The included APK was packaged with Android SDK tools. Its private signing key is excluded. A debug build signed with a different key cannot update it in place. Uninstalling clears the local session.
-
-## Verification
-
-The signed APK passed Android signature verification (v2 and v3). The offline suite passed 83 Java checks and 88 page checks across phone and tablet widths. Live Instagram login, playback and physical-device behavior still need testing.
-
-To verify the packaged file on Linux, run `(cd downloads && sha256sum -c SHA256SUMS)`. To run the tests locally, use a JDK and Node.js with npm.
+## Verify and test
 
 ```sh
+(cd downloads && sha256sum -c SHA256SUMS)
 mkdir -p build/test-classes
-javac -d build/test-classes app/src/main/java/dev/still/instafocus/Routes.java tests/RouteChecks.java
-java -cp build/test-classes dev.still.instafocus.RouteChecks
-npm install --no-save --no-package-lock linkedom
-node tests/filters.mjs
+javac -d build/test-classes app/src/main/java/dev/still/instafocus/Tabs.java tests/TabChecks.java
+java -cp build/test-classes dev.still.instafocus.TabChecks
 ```
+
+The signed download was built with Android SDK tools. The [offline checks](../tests/TabChecks.java) exercise label matching and synthetic phone, tablet, landscape and side-rail layouts. They cannot verify the accessibility tree of a particular Lite build.
+
+## Device test checklist
+
+- With the service disabled, confirm Lite works normally. Enable it from the setup screen.
+- Check the main row in portrait and landscape. Only Reels and Explore should be covered.
+- Open Stories, Add to Story, a DM, the share sheet and a profile. Check that those controls work and no duplicate navigation appears.
+- Switch to another app, rotate and return. Confirm no cover remains elsewhere.
+- Disable the service. Both buttons should be usable again.
